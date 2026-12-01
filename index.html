@@ -155,7 +155,7 @@ scripts:
       <div class="cards-projects">
         {% for p in site.data.projects %}
         <article class="project">
-          {% if p.image %}<img class="project-img" src="{{ p.image | relative_url }}" alt="{{ p.image_alt | escape }}" loading="lazy" width="1440" height="900">{% elsif p.sparql %}<div class="project-sparql" aria-hidden="true"><span><span class="k">PREFIX</span> era: <span class="i">&lt;http://data.europa.eu/949/&gt;</span></span>
+          {% if p.image %}{% if p.image_still %}<picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ p.image_still | relative_url }}">{% endif %}<img class="project-img{% if p.image_fit == 'contain' %} project-img--contain{% endif %}" src="{{ p.image | relative_url }}" alt="{{ p.image_alt | escape }}" loading="lazy" width="1440" height="900">{% if p.image_still %}</picture>{% endif %}{% elsif p.sparql %}<div class="project-sparql" aria-hidden="true"><span><span class="k">PREFIX</span> era: <span class="i">&lt;http://data.europa.eu/949/&gt;</span></span>
 <span> </span>
 <span><span class="k">SELECT</span> ?op <span class="k">WHERE</span> {</span>
 <span>  ?op <span class="k">a</span> <span class="i">era:OperationalPoint</span> .</span>
