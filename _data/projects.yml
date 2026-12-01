@@ -1,6 +1,9 @@
 # Project cards in the "Projects" section.
 # image: a screenshot (put it in assets/img/projects/). Leave it out and set
 # sparql: true to show the SPARQL query panel instead.
+# image_still: a still frame shown instead of an animated image to visitors who
+# prefer reduced motion. image_fit: contain shows the whole image (letterboxed)
+# when it is wider or taller than the 16:10 card.
 - title: TripleTrail
   image: /assets/img/projects/tripletrail.webp
   image_alt: "TripleTrail's map view: high-speed railway sections across Europe coloured by maximum speed, with facets for electrification and speed next to the map"
@@ -25,6 +28,20 @@
     - { label: Open RINF Atlas →, url: "https://rinf-atlas.matdata.eu" }
     - { label: Source on GitHub, url: "https://github.com/Matdata-eu/rinf-atlas" }
     - { label: Services & support, url: "/products.html#rinf-atlas" }
+- title: RINF Routebook
+  image: /assets/img/projects/routebook.webp
+  image_still: /assets/img/projects/routebook-still.webp
+  image_fit: contain
+  image_alt: "RINF Routebook: a route from Sørumsand to Matrand in Norway on the map, then as a schematic track diagram and in the drive view, with the routebook strip of speeds, signals, switches and km posts next to it"
+  text: >-
+    An open-source railway routebook on public ERA RINF data. Pick two stations and it routes over
+    the track-level topology and lists what a driver meets along the way: speed, gradient, signals,
+    switches, tunnels and km posts, with map, schematic, line strip and drive views. Where RINF has
+    no data, it says so instead of guessing.
+  tags: [RINF, Routing, Micro topology, Open source]
+  links:
+    - { label: Open RINF Routebook →, url: "https://routebook.matdata.eu" }
+    - { label: Source on GitHub, url: "https://github.com/Matdata-eu/rinf-routebook" }
 - title: MatGUI
   image: /assets/img/projects/matgui.webp
   image_alt: "MatGUI: a SPARQL query on ERA's RINF endpoint, its results as operational points on a map of Brussels, and the triples of one selected point"
