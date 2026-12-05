@@ -5,6 +5,13 @@ intro: >-
   Complex subjects, explained clearly. These interactive decks walk through hard railway data
   questions step by step; click through them in your browser.
 decks:
+  - title: One railway knowledge graph, many uses
+    text: >-
+      Bane NOR's asset knowledge graph as producer and consumer of RINF with the ERA ontology,
+      and the open-source tools RINF Atlas, Routebook and TripleTrail. ERA webinar "Don't miss
+      the ontology train!" (3 Dec 2026).
+    slides: https://matdata-eu.github.io/slides-webinar-era-2026/
+    source: https://github.com/Matdata-eu/slides-webinar-era-2026
   - title: Building the Norwegian Railway Knowledge Graph
     text: >-
       Bane NOR's production railway knowledge graph: topology first, lift and uplift with SHACL

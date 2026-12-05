@@ -3,11 +3,15 @@
 # upcoming: true adds the yellow "Upcoming" label
 # slides: optional link to the slides
 # Slide decks shown as cards below the timeline live in slide_decks.yml.
+- date: 3 Dec 2026
+  title: One railway knowledge graph, many uses
+  text: Talk at the ERA webinar "Don't miss the ontology train!" · Bane NOR's asset knowledge graph, RINF with the ERA ontology, and open-source tools for railway data
+  slides: https://matdata-eu.github.io/slides-webinar-era-2026/
+  link: { label: Webinar page →, url: "https://www.era.europa.eu/content/era-webinar-dont-miss-ontology-train" }
 - date: 12 Nov 2026
   title: Building the Norwegian Railway Knowledge Graph
   text: Talk at Connected Data London 2026 · Bane NOR's production railway knowledge graph, and where the Semantic Web stack runs off the track
   slides: https://cdl2026.matdata.eu
-  link: { label: Speaker page →, url: "https://2026.connected-data.london/speakers/mathias-vanden-auweele/" }
   link: { label: Speaker page →, url: "https://2026.connected-data.london/speakers/mathias-vanden-auweele/" }
 - date: 25 Oct 2026
   title: "Façade-X tutorial: querying any format"
