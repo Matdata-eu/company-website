@@ -16,6 +16,18 @@
     - { label: Visit tripletrail.eu →, url: "https://tripletrail.eu" }
     - { label: Live demo, url: "https://demo.tripletrail.eu" }
     - { label: Source on GitHub, url: "https://github.com/Matdata-eu/tripletrail" }
+- title: ViaFerra
+  image: /assets/img/projects/viaferra.webp
+  image_alt: "ViaFerra: four plans from Köln to Milano for a 600 m container train, each with an outcome level, next to the routes drawn on a map of Europe"
+  text: >-
+    Rail route planning across Europe. Give it an origin, a destination and a train, and it returns
+    ranked plans the train can really run, checked against ERA's RINF and ERATV data. Every result
+    gets an outcome level and a plain explanation, with handovers and ways around the blockers.
+    Powered by TripleTrail.
+  tags: [Route planning, RINF, ERATV, TripleTrail]
+  links:
+    - { label: Visit viaferra.eu →, url: "https://viaferra.eu" }
+    - { label: Try the app, url: "https://app.viaferra.eu" }
 - title: RINF Atlas
   image: /assets/img/projects/rinf-atlas.webp
   image_alt: "RINF Atlas: Norwegian infrastructure around Oslo on a map with class filters, the details of one signal, and a line profile from Oslo S to Lillestrøm showing speed, electrification and gauge per section"
